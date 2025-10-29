@@ -1,0 +1,124 @@
+/* HTML va BODY to‘liq balandlikda bo‘lsin */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+/* Body: fon + markazlashtirish */
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Main container - har doim ekranning o‘rtasida */
+.App {
+  text-align: center;
+  padding: 30px 20px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 20px;
+  width: 90%;
+  max-width: 850px;
+  margin: 40px auto; /* 👉 har doim o‘rtada */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  box-sizing: border-box;
+}
+
+/* Title */
+.title {
+  font-size: 2.2rem;
+  color: #ff4081;
+  margin-bottom: 15px;
+  word-break: break-word;
+}
+
+/* Message text */
+.message {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+/* Gallery container */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+/* Gallery images - responsive */
+.gallery-img {
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* Button */
+.btn {
+  background: #ff4081;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+/* Hover button effect */
+.btn:hover {
+  background: #e73370;
+}
+
+@media (max-width: 600px) {
+  .App {
+    margin: 40px auto; /* yuqoridan pastga normal masofa */
+    padding: 20px 15px;
+    width: 95%;
+  }
+
+  .title {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+  }
+
+  .message {
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+  }
+
+  .btn {
+    width: 100%;
+    max-width: 240px;
+    font-size: 0.95rem;
+    padding: 12px 20px;
+  }
+
+  .gallery-img {
+    max-width: 140px;
+    width: 100%;
+    height: auto;
+  }
+
+  .gallery {
+    gap: 12px;
+  }
+}
